@@ -1,0 +1,6 @@
+{
+  "name": "Kiddiz Parc — Parc de jeux couvert à Fourmies",
+  "description": "Parc de jeux couvert de 1 000 m² pour enfants à Fourmies (Avesnois, Nord). Ouverture en décembre 2026 : espaces de jeux, anniversaires, snack et informations pratiques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

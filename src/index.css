@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #ffffff;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes rainbowFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes rainbowFlowVertical {
+  0% {
+    background-position: 50% 0%;
+  }
+  50% {
+    background-position: 50% 100%;
+  }
+  100% {
+    background-position: 50% 0%;
+  }
+}
+
+.rainbow-gradient {
+  background: linear-gradient(
+    90deg,
+    #ff5a36 0%,
+    #ffb800 22%,
+    #00c49a 48%,
+    #2b95d6 74%,
+    #8b5cf6 100%
+  );
+  background-size: 200% 200%;
+  animation: rainbowFlow 9s ease infinite;
+}
+
+.rainbow-gradient-vertical {
+  background: linear-gradient(
+    180deg,
+    #ff5a36 0%,
+    #ffb800 22%,
+    #00c49a 48%,
+    #2b95d6 74%,
+    #8b5cf6 100%
+  );
+  background-size: 200% 200%;
+  animation: rainbowFlowVertical 9s ease infinite;
+}
+
+.rainbow-text {
+  background: linear-gradient(
+    95deg,
+    #ff5a36 0%,
+    #f59e0b 32%,
+    #00b4a2 65%,
+    #8b5cf6 100%
+  );
+  background-size: 200% auto;
+  animation: rainbowFlow 8s ease infinite;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.rainbow-text-light {
+  background: linear-gradient(
+    95deg,
+    #ff8a65 0%,
+    #ffd54f 34%,
+    #4dd0e1 68%,
+    #c084fc 100%
+  );
+  background-size: 200% auto;
+  animation: rainbowFlow 8s ease infinite;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-editorial-dots {
+  background-image: radial-gradient(rgba(15, 23, 42, 0.065) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.bg-editorial-dots-light {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .rainbow-gradient,
+  .rainbow-gradient-vertical,
+  .rainbow-text,
+  .rainbow-text-light {
+    animation: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
